@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Citimall Tuban</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="icon" sizes="32x32" href="logo.png">
+  <link rel="icon" sizes="16x16" href="logo.png">
+</head>
+
+<body>
+
+  <!-- BACK BUTTON -->
+  <a href="index.html" class="back-btn">← Back</a>
+
+  <!-- PROJECT HEADER -->
+  <h1 class="project-title">
+    Citimall Tuban
+  </h1>
+
+  <div class="project-subtitle">
+    Drafter MEP
+  </div>
+
+  <div class="project-tools">
+    Tools: Revit MEP, AutoCAD
+  </div>
+
+  <!-- SECTION 1 -->
+  <section class="project-section">
+<div class="project-img">
+      <img src="tata udara.jpg"> 
+    </div>
+
+    <div class="project-desc">
+      <h2>ducting</h2>
+
+      <p>
+        BIM coordination for the main lobby area including architectural integration,
+        lighting layout, and MEP system coordination.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- SECTION 2 -->
+  <section class="project-section">
+
+    <div class="project-img">
+      <img src="tata udara.jpg"> 
+    </div>
+
+    <div class="project-desc">
+      <h2>HVAC System</h2>
+
+      <p>
+        Design and modeling of HVAC systems to ensure efficient air circulation,
+        thermal comfort, and coordination with ceiling spaces.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- SECTION 3 -->
+  <section class="project-section">
+
+    <div class="project-img">
+      <img src="penerangan.jpg"> 
+    </div>
+
+    <div class="project-desc">
+      <h2>Electrical Layout</h2>
+
+      <p>
+        Electrical distribution planning and BIM coordination for lighting,
+        power systems, and cable routing throughout the project.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- SECTION 4 -->
+  <section class="project-section">
+
+    <div class="project-img">
+      <img src="penerangan.jpg"> 
+    </div>
+
+    <div class="project-desc">
+      <h2>Sprinkler System</h2>
+
+      <p>
+        Fire protection system modeling including sprinkler pipe routing,
+        head placement, and coordination with architectural elements.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- SECTION 5 -->
+  <section class="project-section">
+
+    <div class="project-img">
+      <img src="penerangan.jpg"> 
+    </div>
+
+    <div class="project-desc">
+      <h2>CCTV System</h2>
+
+      <p>
+        Security system integration and CCTV placement planning to provide
+        efficient monitoring coverage across the resort area.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- SECTION 6 -->
+  <section class="project-section">
+
+    <div class="project-img">
+      <img src="penerangan.jpg"> 
+    </div>
+
+    <div class="project-desc">
+      <h2>Hydrant System</h2>
+
+      <p>
+        Fire hydrant system planning and coordination to ensure safety compliance
+        and accessibility throughout the building.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- SCROLL SCRIPT -->
+  <script>
+
+    let lastScroll = 0;
+
+    const backBtn = document.querySelector(".back-btn");
+
+    window.addEventListener("scroll", () => {
+
+      let currentScroll = window.pageYOffset;
+
+      if (currentScroll > lastScroll) {
+
+        backBtn.style.transform = "translateY(-80px)";
+        backBtn.style.opacity = "0";
+
+      } else {
+
+        backBtn.style.transform = "translateY(0)";
+        backBtn.style.opacity = "1";
+      }
+
+      lastScroll = currentScroll;
+
+    });
+
+  </script>
+
+</body>
+</html>
